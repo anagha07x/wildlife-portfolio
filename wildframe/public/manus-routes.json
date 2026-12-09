@@ -1,0 +1,1 @@
+{"routes":[{"path":"/","title":"Wildframe — Home"},{"path":"/gallery","title":"Gallery"},{"path":"/videos","title":"Field cinema"},{"path":"/stories","title":"Field stories"},{"path":"/stories/:slug","title":"Field story"},{"path":"/locations","title":"Locations"},{"path":"/about","title":"About"},{"path":"/contact","title":"Contact"}]}
