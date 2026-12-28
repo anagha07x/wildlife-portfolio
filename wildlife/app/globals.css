@@ -35,8 +35,9 @@ img { display: block; max-width: 100%; }
 .menu-toggle { display: none; }
 
 .hero { position: relative; min-height: min(850px, calc(100svh - 74px)); height: 790px; max-height: 920px; overflow: hidden; background: var(--pepper); color: var(--parchment); isolation: isolate; }
-.hero-photo { position: absolute; inset: -5% 0 0; z-index: -3; will-change: transform; }
-.hero-photo img { width: 100%; height: 100%; object-fit: cover; object-position: center 48%; filter: saturate(.72) brightness(.68); }
+.hero-photo { position: absolute; inset: -5% 0 0; z-index: -3; overflow: hidden; will-change: transform; }
+.hero-photo::before { content: ""; position: absolute; inset: -24px; background: center 48% / cover no-repeat url('/images/tiger-instagram-portrait.webp'); filter: blur(20px) brightness(.34) saturate(.72); transform: scale(1.04); }
+.hero-photo img { position: relative; z-index: 1; width: 100%; height: 100%; object-fit: contain; object-position: center center; filter: saturate(.88) brightness(.92); }
 .hero-shade { position: absolute; inset: 0; z-index: -2; background: linear-gradient(90deg, rgba(15,24,10,.80) 0%, rgba(15,24,10,.43) 43%, rgba(15,24,10,.08) 100%), linear-gradient(0deg, rgba(15,24,10,.58) 0%, transparent 38%); }
 .hero-title-layer { position: absolute; z-index: 1; left: max(9.1vw, calc((100vw - 1480px)/2)); top: 18%; width: min(700px, 68vw); will-change: transform; }
 .hero-kicker, .section-kicker { font: 10px/1.4 var(--font-kicker), Georgia, serif; letter-spacing: .24em; text-transform: uppercase; }
@@ -98,6 +99,17 @@ img { display: block; max-width: 100%; }
 .footer-contact span { color: var(--brass); }
 .footer-bottom { border-top: 1px solid var(--nettle); padding-top: 15px; display: flex; justify-content: space-between; gap: 20px; color: var(--parchment-muted); font: 9px/1.4 var(--font-mono), monospace; letter-spacing: .04em; }
 
+/* Quiet photographic foliage, present throughout the home-page scroll. */
+.home-main { position: relative; }
+.home-foliage-motion { position: fixed; z-index: 10; inset: 74px 0 0; overflow: hidden; pointer-events: none; }
+.photo-foliage { position: absolute; width: clamp(170px, 20vw, 285px); height: min(56vh, 520px); opacity: .08; mix-blend-mode: multiply; will-change: transform; }
+.photo-foliage img { width: 100%; height: 100%; object-fit: cover; filter: saturate(.78) brightness(.82); }
+.photo-foliage-left { top: 0; left: 0; mask-image: linear-gradient(90deg, #000 0%, rgba(0,0,0,.92) 48%, transparent 100%); }
+.photo-foliage-right { top: 19vh; right: 0; height: min(48vh, 460px); opacity: .07; mask-image: linear-gradient(270deg, #000 0%, rgba(0,0,0,.7) 36%, transparent 83%); }
+.photo-foliage-low { left: 0; top: 76vh; height: min(42vh, 410px); opacity: .07; mask-image: linear-gradient(90deg, #000 0%, rgba(0,0,0,.7) 30%, transparent 78%); }
+.hero-foliage { opacity: .14; }
+.hero-foliage img { width: 100%; height: 100%; object-fit: cover; object-position: 15% 50%; mask-image: linear-gradient(90deg, #000 0%, rgba(0,0,0,.7) 18%, transparent 66%), linear-gradient(0deg, #000 0%, transparent 68%); mask-composite: intersect; filter: saturate(.76) brightness(.86); }
+
 @media (max-width: 900px) {
   .site-header-inner { width: calc(100% - 40px); }
   .primary-nav { gap: 18px; font-size: 9px; }
@@ -128,7 +140,7 @@ img { display: block; max-width: 100%; }
   .primary-nav .nav-contact { padding-left: 0; border-left: 0; }
   .hero { height: min(830px, calc(100svh - 66px)); min-height: 660px; }
   .hero-photo { inset: 0; }
-  .hero-photo img { object-position: 59% center; }
+  .hero-photo img { object-fit: cover; object-position: 50% center; }
   .hero-shade { background: linear-gradient(90deg, rgba(15,24,10,.75), rgba(15,24,10,.2)), linear-gradient(0deg, rgba(15,24,10,.62), transparent 42%); }
   .hero-title-layer { left: 25px; top: 17%; width: calc(100% - 45px); }
   .hero-kicker { max-width: 270px; font-size: 8px; letter-spacing: .19em; }
@@ -144,6 +156,11 @@ img { display: block; max-width: 100%; }
   .hero-bottomline div { gap: 14px; font-size: 8px; }
   .hero-bottomline div a { max-width: 90px; line-height: 1.5; }
   .hero-index { right: 20px; top: 18px; }
+  .home-foliage-motion { inset: 66px 0 0; }
+  .photo-foliage { width: 24vw; height: 34vh; opacity: .06; }
+  .photo-foliage-right { top: 28vh; height: 31vh; opacity: .055; }
+  .photo-foliage-low { top: 76vh; height: 26vh; }
+  .hero-foliage { opacity: .10; }
   .section-wrap { width: calc(100% - 40px); }
   .field-highlights { display: flex; flex-direction: column; padding-top: 74px; padding-bottom: 82px; gap: 45px; }
   .section-side h2 { margin-top: 17px; font-size: 58px; }

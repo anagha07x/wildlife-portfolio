@@ -1,0 +1,12 @@
+Homepage image sources, accessed 2026-12-13
+
+Instagram post supplied by user: https://www.instagram.com/p/CXV7BYyPVUx/?jplx=NXBud3V1MHRkYnYx
+The public post opens, but Instagram places a sign-up overlay over the image and does not expose a downloadable original. Its caption: “Eye contact is way more intimate than words will ever be.” The post's profile caption/tags place it at Pench Tiger Reserve and mention tiger in water. Use the requested fallback equivalent rather than presenting a screenshot crop as the original.
+
+Selected tiger hero alternative: “A tiger in the dark — Free Photo on Unsplash” (search result source Unsplash), 7313×5485 JPEG. Downloaded from image search to `public/images/tiger-water-dark.jpg`; local source before copy `/home/ubuntu/upload/search_images/C0pVoOAEQoVz.jpg`; result URL https://files.manuscdn.com/search-media/310519663884502974/btC6qkldH3fFHe7cJeOpXP/Stw4ksfQ5PSn9xcSjv7XDa.jpg. Composition: intimate tiger at waterline, dark forest shade, strong reflection.
+
+Foliage photo layer 1: “Rainforest Leaves Pictures — Free Images on Unsplash”, 3000×1987 JPEG. Copied as `public/images/rainforest-leaves-dark.jpg`; source `/home/ubuntu/upload/search_images/M00xelmQrcz9.jpg`; result URL https://files.manuscdn.com/search-media/310519663884502974/btC6qkldH3fFHe7cJeOpXP/sbPVP8k97E6FhiXjG3dXYK.jpg. Detailed tropical leaves and fern, dark forest colors.
+
+Foliage photo layer 2: “Sunlight filtering through green forest leaves and branches — Free Photo on Unsplash”, 3000×2000 JPEG. Copied as `public/images/forest-canopy-backlit.jpg`; source `/home/ubuntu/upload/search_images/0Sg1UKOPAHzu.jpg`; result URL https://files.manuscdn.com/search-media/310519663884502974/btC6qkldH3fFHe7cJeOpXP/yZespVwaR5vT9yEE5WvPgE.jpg. Backlit canopy branches and leaves with real vein detail.
+
+A separate photorealistic transparent rainforest foliage cluster was generated at `/manus-storage/public/async-images/VTvsnpxu2hUsgd2rsaMuRx/image-1.webp` and can be used if available; the local photographic assets remain the stable fallback.

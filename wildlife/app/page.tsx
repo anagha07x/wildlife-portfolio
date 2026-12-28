@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { HomeHero } from '@/components/home-hero';
+import { HomeFoliageMotion } from '@/components/home-foliage-motion';
 
 export const metadata: Metadata = {
   title: 'Wildlife, met at its own pace',
@@ -10,9 +11,9 @@ export const metadata: Metadata = {
 const imageObject = {
   '@context': 'https://schema.org',
   '@type': 'ImageObject',
-  name: 'Bengal tiger on a forest track at first light',
-  description: 'A tiger pauses on a shaded forest road in Kabini.',
-  contentUrl: '/images/tiger-road.jpg',
+  name: 'Bengal tiger at the waterline',
+  description: 'A tiger drinking at a shaded forest waterline.',
+  contentUrl: '/images/tiger-instagram-portrait.webp',
   creator: { '@type': 'Person', name: 'Wildframe field archive' },
   locationCreated: { '@type': 'Place', name: 'Kabini, Karnataka, India' },
 };
@@ -21,6 +22,8 @@ export default function HomePage() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(imageObject).replace(/</g, '\\u003c') }} />
+      <main className="home-main">
+      <HomeFoliageMotion />
       <HomeHero />
       <section className="field-highlights section-wrap" aria-labelledby="highlights-title">
         <div className="section-side">
@@ -64,6 +67,7 @@ export default function HomePage() {
         <p>For a considered use of an image, or a project that asks for time in the field.</p>
         <Link className="text-link" href="/contact">Make an enquiry <span aria-hidden="true">↗</span></Link>
       </section>
+      </main>
     </>
   );
 }
